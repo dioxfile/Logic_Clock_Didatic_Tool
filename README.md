@@ -12,6 +12,16 @@ LLCTT is distributed for **Linux** and **Windows**. In both versions, the user d
 
 ### For further details, the complete and detailed description of the LLCTT is presented in the article _Lamport Logical Clock Teaching Tool (LLCTT): A New Tool for Teaching Clock Synchronization in Distributed Systems_ published in the Revista Brasileira de Informática na Educação, Vol. 34 (2026), DOI: [10.5753/rbie.2026.6060](https://doi.org/10.5753/rbie.2026.6060). The RBIE is one of the leading scientific journals in Computer Science Education and Educational Informatics in Latin America, maintained by the Sociedade Brasileira de Computação. ([journals-sol.sbc.org.br][1])
 
+---
+
+## Scientific Presentation on Faculti
+
+LLCTT is also presented in a research interview on **Faculti**, where its developer discusses the motivation behind the tool, its educational purpose, and its application to teaching Lamport logical clocks and physical clock synchronization in distributed systems.
+
+This presentation complements the scientific article published in RBIE and provides an accessible introduction to LLCTT for students, educators, and researchers interested in distributed systems and computer science education.
+
+▶️ **[Watch the scientific presentation on Faculti — LLCTT: A Teaching Tool for Lamport Logical Clocks and Physical Clock Synchronization](https://faculti.net/llctt-a-teaching-tool-for-lamport-logical-clocks-and-physical-clock-synchronization)**
+
 [1]: https://journals-sol.sbc.org.br/index.php/rbie? "Revista Brasileira de Informática na Educação - Journals - SBC"
 
 ---
